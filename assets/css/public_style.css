@@ -1,0 +1,278 @@
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Login/Register/Booking Card */
+.form-card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+.form-card h2 {
+    text-align: center;
+    color: #4a6b4c; /* Main Green Color */
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* Form Group Styling */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+/* Button Styling */
+.form-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4a6b4c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.form-button:hover {
+    background-color: #3a5b3c;
+}
+
+/* Link Styling */
+.form-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-link a {
+    color: #4a6b4c;
+    text-decoration: none;
+}
+
+.form-link a:hover {
+    text-decoration: underline;
+}
+
+/* Alert/Message Box */
+#message {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 4px;
+    display: none; /* Hidden by default */
+}
+
+#message.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+#message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Styles for the Booking Page */
+#appointmentList {
+    margin-top: 20px;
+}
+#appointmentList p {
+    color: #666;
+}
+#appointmentList ul {
+    list-style: none;
+    padding: 0;
+}
+#appointmentList li {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    border-left: 4px solid #4a6b4c;
+}
+#appointmentList .status {
+    font-weight: bold;
+}
+
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Login/Register/Booking Card */
+.form-card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+.form-card h2 {
+    text-align: center;
+    color: #4a6b4c; /* Main Green Color */
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* Form Group Styling */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+/* Button Styling */
+.form-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4a6b4c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.form-button:hover {
+    background-color: #3a5b3c;
+}
+
+/* Link Styling */
+.form-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-link a {
+    color: #4a6b4c;
+    text-decoration: none;
+}
+
+.form-link a:hover {
+    text-decoration: underline;
+}
+
+/* Alert/Message Box */
+#message {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 4px;
+    display: none; /* Hidden by default */
+}
+
+#message.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+#message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* --- NEW STYLES FOR PATIENT DASHBOARD --- */
+
+/* Tab Navigation */
+.tab-nav {
+    display: flex;
+    border-bottom: 2px solid #eee;
+    margin-bottom: 20px;
+}
+.tab-link {
+    background: none;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1em;
+    color: #666;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-color 0.3s;
+}
+.tab-link.active {
+    color: #4a6b4c;
+    border-bottom-color: #4a6b4c;
+    font-weight: bold;
+}
+.tab-link:hover {
+    color: #4a6b4c;
+}
+.tab-link i {
+    margin-right: 8px;
+}
+
+/* Tab Content */
+.tab-content {
+    display: none; /* Hidden by default */
+}
+
+/* Appointment History Table */
+#appointmentHistoryList table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+#appointmentHistoryList th, #appointmentHistoryList td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+#appointmentHistoryList th {
+    background-color: #f9f9f9;
+}

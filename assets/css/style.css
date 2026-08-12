@@ -1,0 +1,432 @@
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* Main Layout Container */
+.main-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- Sidebar --- */
+.sidebar {
+    width: 240px;
+    background-color: #4a6b4c; /* Main Green Color */
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar .logo {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar .logo i {
+    font-size: 2em;
+}
+
+.sidebar .logo h2 {
+    margin: 10px 0 0;
+    font-size: 1.2em;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 15px 20px;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #5a7b5c;
+}
+
+.sidebar ul li a.active {
+    background-color: #3a5b3c;
+    font-weight: bold;
+}
+
+.sidebar ul li a i {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+/* --- Main Content Area --- */
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content header {
+    background-color: #fff;
+    padding: 15px 30px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid #eee;
+}
+
+.main-content header h2 {
+    margin: 0;
+    font-size: 1.5em;
+    color: #4a6b4c;
+}
+
+/* --- Dashboard Specific Styles --- */
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+
+.dashboard-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    width: calc(20% - 20px); /* 5 cards per row */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card i {
+    color: #4a6b4c;
+}
+
+.dashboard-card h4 {
+    margin: 15px 0 0;
+    font-size: 1em;
+}
+
+/* --- General Page Content Layout (for modules) --- */
+.page-content {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    flex-grow: 1;
+}
+
+.form-container {
+    width: 350px;
+    flex-shrink: 0;
+}
+
+.data-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-container h3, .data-container h3 {
+    margin-top: 0;
+    color: #4a6b4c;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"],
+.form-group input[type="number"],
+.form-group input[type="datetime-local"],
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* --- Controls and Table Styles --- */
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.controls button {
+    background-color: #4a6b4c;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.controls #deleteBtn {
+    background-color: #c82333;
+}
+
+.controls input[type="text"] {
+    margin-left: auto;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    flex-grow: 1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead tr {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+tbody tr {
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+tbody tr:last-of-type {
+    border-bottom: 0;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+tbody tr.selected {
+    background-color: #d3e3a9; /* Highlight color for selected row */
+}
+
+/* --- Status Styles for Patient Table --- */
+.status-pending { color: #ffc107; font-weight: bold; }
+.status-consulted { color: #007bff; font-weight: bold; }
+.status-completed { color: #28a745; font-weight: bold; }
+
+
+/*
+=========================================
+CHECK UP PAGE SPECIFIC STYLES
+=========================================
+*/
+
+.checkup-content {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    flex-grow: 1;
+}
+
+/* Left Panel */
+.patient-selection-panel {
+    width: 300px;
+    flex-shrink: 0;
+    background-color: #4a6b4c; /* Main green color */
+    color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.patient-selection-panel h4 {
+    color: #fff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 10px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.patient-selection-panel label {
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+/* THE FIX: Style all inputs and selects inside the green panel */
+.patient-selection-panel input[type="text"],
+.patient-selection-panel input[type="date"],
+.patient-selection-panel select {
+    background-color: #5a7b5c; /* Lighter green background */
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    margin-top: 5px;
+}
+
+/* Make readonly inputs look like static text fields */
+.patient-selection-panel input[readonly] {
+    background-color: #3a5b3c;
+    border-color: transparent;
+    cursor: default;
+}
+
+/* Right Panel */
+.checkup-details-panel {
+    flex-grow: 1;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.checkup-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.checkup-section {
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.list-section h4, .checkup-vitals h4, .remarks-section h4, .fees-section h4 {
+    margin-top: 0;
+    color: #4a6b4c;
+}
+
+.list-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.list-controls select { flex-grow: 1; }
+.list-controls button { padding: 8px 12px; }
+
+.item-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    min-height: 80px;
+    background: #f9f9f9;
+    border: 1px dashed #ccc;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+.item-list li {
+    background: #e9ecef;
+    padding: 5px 10px;
+    border-radius: 4px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.remove-item-btn {
+    background: none;
+    border: none;
+    color: #c82333;
+    font-size: 1.2em;
+    cursor: pointer;
+    padding: 0 5px;
+}
+
+.remarks-section, .fees-section, .action-buttons {
+    grid-column: span 2;
+}
+
+.fees-section {
+    display: flex;
+    gap: 20px;
+}
+
+.action-buttons {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.action-buttons button {
+    padding: 12px 25px;
+    font-size: 1.1em;
+}
+
+.action-buttons #printBtn {
+    background-color: #007bff;
+}
+
+.action-buttons #printBtn:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+/* --- NOTIFICATION BANNER STYLES --- */
+.notification-banner {
+    position: fixed;
+    top: -100px; /* Start off-screen */
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    color: #fff;
+    font-size: 1.1em;
+    z-index: 1000;
+    transition: top 0.5s ease-in-out;
+    text-align: center;
+}
+
+.notification-banner.show {
+    top: 20px; /* Slide into view */
+}
+
+.notification-banner.success {
+    background-color: #28a745; /* Green for success */
+}
+
+.notification-banner.error {
+    background-color: #dc3545; /* Red for error */
+}
+/* --- FIX FOR CUMULATIVE LAYOUT SHIFT (CLS) --- */
+.dashboard-card i {
+    display: block;
+    min-height: 48px; /* Corresponds to the fa-3x size */
+    min-width: 48px;  /* Ensures a stable box for the icon to load into */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- ADJUSTMENT FOR NEW H3 TAGS --- */
+.dashboard-card h3 {
+    margin: 15px 0 0;
+    font-size: 1em;
+}
